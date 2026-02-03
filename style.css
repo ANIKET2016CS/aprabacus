@@ -293,3 +293,23 @@ footer ul li a:hover {
 #slideshow img.active {
     opacity: 1;
 }
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    nav .container {
+        flex-direction: column;
+    }
+    nav ul {
+        margin-top: 10px;
+    }
+    .course-grid, .benefit-grid {
+        grid-template-columns: 1fr;
+    }
+    /* Reduce blur on mobile for performance */
+    .glass, nav, .hero, .course-card, .benefit-item, .video-embed, .contact form, footer, .btn {
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+    }
+}
